@@ -1,0 +1,6 @@
+{
+  "name": "Computer Peripherals Lesson",
+  "description": "บทเรียนออนไลน์วิชาระบบคอมพิวเตอร์และอุปกรณ์ต่อพ่วง เรื่องการตัดสินใจและการดำเนินการของอุปกรณ์ต่อพ่วง ระดับชั้น ปวช.1",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
